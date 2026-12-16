@@ -1,0 +1,2 @@
+/* Smart Track UI helper placeholder.
+   Core page interactions are handled by backend.js. */
